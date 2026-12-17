@@ -276,7 +276,3 @@ dbt snapshot       # SCD2 dimensions + FactTrips
 
 ---
 
-## 👤 Author
-
-**Aryan Mirajkar**
-GitHub: [@aryan9803](https://github.com/aryan9803)
